@@ -1,0 +1,26 @@
+# Model weights and runtime artifacts
+models/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+ollama/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test / eval outputs
+eval/runs/
+*.log
